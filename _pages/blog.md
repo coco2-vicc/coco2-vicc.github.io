@@ -12,7 +12,7 @@ nav_order: 6
   <div class="map-container text-center mb-5 pb-3 border-bottom">
     <figure class="figure d-block mb-2">
       <img 
-        src="{{ '/assets/img/blog/2026_oct_map.png' | relative_url }}" 
+        src="{{ '/assets/img/blog/2026_nov_map.png' | relative_url }}" 
         alt="COCO2 Southern Ocean Field Sites and Float Trajectories" 
         class="img-fluid rounded shadow-sm"
         data-zoomable
